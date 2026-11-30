@@ -5,6 +5,11 @@ import assert from 'node:assert/strict';
 import {fantasyPoints,priorGames,matchupOpponent} from './player-context.mjs';
 
 const root=new URL('../',import.meta.url),cache=new URL('.sites-runtime/clues-cache/',root);
+const fromArg=process.argv.find(arg=>arg.startsWith('--from-week='));
+const fromWeek=fromArg?Number(fromArg.split('=')[1]):null;
+if(fromArg)assert(Number.isInteger(fromWeek)&&fromWeek>=2&&fromWeek<=18,'Invalid --from-week');
+const reportFile=new URL('research/player-clues-report.json',root);
+const previousReport=fromWeek?JSON.parse(await fs.readFile(reportFile,'utf8')):[];
 await fs.mkdir(cache,{recursive:true});
 const pools=[];
 for(const season of [2025,2026]) {
@@ -39,11 +44,32 @@ for(const season of [2024,2025,2026]) {
 const report=[];
 for(const pool of pools) {
   const season=pool.rounds[0].season;
-  const clues={version:1,season,generatedAt:new Date().toISOString(),formats:{},opponents:{},form:{},sources:{stats:'https://api.sleeper.app/stats/nfl/{season}/{week}?season_type=regular',schedule:`https://api.sleeper.app/schedule/nfl/regular/${season}`,opponentFallback:'https://api.sleeper.app/projections/nfl/{season}/{week}?season_type=regular (team and game identity only; projected scores are not used)'}};
+  const previous=previousReport.find(entry=>entry.season===season);
+  if(fromWeek&&season===2025) {
+    assert.equal(previous?.rounds,pool.rounds.length,'The historical pool changed; run a full enrichment');
+    report.push(previous);
+    continue;
+  }
+  const clueFile=new URL(`dist/clues-${season}.js`,root);
+  let clues={version:1,season,generatedAt:new Date().toISOString(),formats:{},opponents:{},form:{},sources:{stats:'https://api.sleeper.app/stats/nfl/{season}/{week}?season_type=regular',schedule:`https://api.sleeper.app/schedule/nfl/regular/${season}`,opponentFallback:'https://api.sleeper.app/projections/nfl/{season}/{week}?season_type=regular (team and game identity only; projected scores are not used)'}};
+  if(fromWeek) {
+    const context={window:{}};
+    vm.runInNewContext(await fs.readFile(clueFile,'utf8'),context);
+    const frozen=context.window.LINEUP_CLUES[season];
+    const historical=pool.rounds.filter(round=>round.week<fromWeek);
+    assert.equal(previous?.rounds,historical.length,'The existing clues must cover exactly the earlier rounds');
+    for(const round of historical)for(const player of round.teams.flatMap(team=>team.players)) {
+      const key=`${round.week}:${player.player_id}`;
+      assert(Object.hasOwn(frozen.opponents,key)&&Object.hasOwn(frozen.form,`${frozen.formats[round.leagueId]}:${key}`),`Missing frozen clue: ${round.key}:${key}`);
+    }
+    clues={...frozen,generatedAt:clues.generatedAt};
+  }
   const projections=new Map();
   let checked=0,missingOpponent=0,missingHistory=0;
   const mismatches=[];
-  for(const round of pool.rounds) {
+  const freshRounds=fromWeek?pool.rounds.filter(round=>round.week>=fromWeek):pool.rounds;
+  assert(freshRounds.length,'No new rounds for enrichment');
+  for(const round of freshRounds) {
     const scoring=Object.fromEntries(Object.entries(round.scoring).filter(([,v])=>v!==0).sort(([a],[b])=>a.localeCompare(b)));
     const format=createHash('sha256').update(JSON.stringify(scoring)).digest('hex').slice(0,12);
     if(clues.formats[round.leagueId])assert.equal(clues.formats[round.leagueId],format);
@@ -70,12 +96,12 @@ for(const pool of pools) {
     }
   }
   assert.equal(mismatches.length,0,`Scoring mismatches: ${JSON.stringify(mismatches.slice(0,10))}`);
-  const starters=pool.rounds.reduce((n,r)=>n+r.teams.reduce((sum,t)=>sum+t.players.length,0),0);
+  const starters=freshRounds.reduce((n,r)=>n+r.teams.reduce((sum,t)=>sum+t.players.length,0),0);
   assert(checked>=starters*.95,`Insufficient verified stats coverage for ${season}`);
   assert(missingOpponent<=starters*.05,`Insufficient opponent coverage for ${season}`);
-  await fs.writeFile(new URL(`dist/clues-${season}.js`,root),`(window.LINEUP_CLUES ||= {})[${season}] = ${JSON.stringify(clues)};\n`);
-  report.push({season,rounds:pool.rounds.length,verifiedScores:checked,uniqueForms:Object.keys(clues.form).length,missingOpponent,missingHistory});
+  await fs.writeFile(clueFile,`(window.LINEUP_CLUES ||= {})[${season}] = ${JSON.stringify(clues)};\n`);
+  report.push({season,rounds:pool.rounds.length,verifiedScores:checked+(previous?.verifiedScores??0),uniqueForms:Object.keys(clues.form).length,missingOpponent:missingOpponent+(previous?.missingOpponent??0),missingHistory:missingHistory+(previous?.missingHistory??0)});
 }
 await fs.mkdir(new URL('research/',root),{recursive:true});
-await fs.writeFile(new URL('research/player-clues-report.json',root),JSON.stringify(report,null,2)+'\n');
+await fs.writeFile(reportFile,JSON.stringify(report,null,2)+'\n');
 console.log(JSON.stringify(report));

@@ -1,14 +1,14 @@
 {
   "summary": {
-    "previous": 2495,
-    "total": 2748,
-    "added": 253,
+    "previous": 2748,
+    "total": 2966,
+    "added": 218,
     "leagues": 66,
     "distribution": {
-      "close_winner": 311,
-      "competitive_win": 557,
-      "comfortable_win": 739,
-      "blowout": 1141
+      "close_winner": 336,
+      "competitive_win": 609,
+      "comfortable_win": 796,
+      "blowout": 1225
     }
   },
   "pages": [],
@@ -29,7 +29,7 @@
         "K",
         "DEF"
       ],
-      "accepted": 5
+      "accepted": 3
     },
     {
       "league_id": "1312635303336357888",
@@ -47,7 +47,7 @@
         "FLEX",
         "DEF"
       ],
-      "accepted": 5
+      "accepted": 2
     },
     {
       "league_id": "1389704453954736128",
@@ -80,7 +80,7 @@
         "K",
         "DEF"
       ],
-      "accepted": 5
+      "accepted": 3
     },
     {
       "league_id": "1389708072447901696",
@@ -129,7 +129,7 @@
         "FLEX",
         "FLEX"
       ],
-      "accepted": 4
+      "accepted": 3
     },
     {
       "league_id": "1367223707642134528",
@@ -146,7 +146,7 @@
         "K",
         "DEF"
       ],
-      "accepted": 5
+      "accepted": 4
     },
     {
       "league_id": "1367294982964125696",
@@ -163,7 +163,7 @@
         "K",
         "DEF"
       ],
-      "accepted": 5
+      "accepted": 4
     },
     {
       "league_id": "1381895213097684992",
@@ -179,7 +179,7 @@
         "K",
         "DEF"
       ],
-      "accepted": 5
+      "accepted": 4
     },
     {
       "league_id": "1382195849081147392",
@@ -196,7 +196,7 @@
         "K",
         "DEF"
       ],
-      "accepted": 3
+      "accepted": 4
     },
     {
       "league_id": "1384928008862732288",
@@ -230,7 +230,7 @@
         "K",
         "DEF"
       ],
-      "accepted": 5
+      "accepted": 3
     },
     {
       "league_id": "1389357974920654848",
@@ -279,7 +279,7 @@
         "FLEX",
         "DEF"
       ],
-      "accepted": 4
+      "accepted": 2
     },
     {
       "league_id": "1389362699644706816",
@@ -295,7 +295,7 @@
         "K",
         "DEF"
       ],
-      "accepted": 4
+      "accepted": 5
     },
     {
       "league_id": "1389363029384114176",
@@ -328,7 +328,7 @@
         "K",
         "DEF"
       ],
-      "accepted": 5
+      "accepted": 4
     },
     {
       "league_id": "1389706408844365824",
@@ -344,7 +344,7 @@
         "K",
         "DEF"
       ],
-      "accepted": 4
+      "accepted": 5
     },
     {
       "league_id": "1389706856162656258",
@@ -361,7 +361,7 @@
         "K",
         "DEF"
       ],
-      "accepted": 4
+      "accepted": 5
     },
     {
       "league_id": "1389740595995480066",
@@ -377,7 +377,7 @@
         "FLEX",
         "DEF"
       ],
-      "accepted": 5
+      "accepted": 3
     },
     {
       "league_id": "1389755923915894784",
@@ -409,7 +409,7 @@
         "FLEX",
         "FLEX"
       ],
-      "accepted": 5
+      "accepted": 4
     },
     {
       "league_id": "1390766319405662208",
@@ -444,7 +444,7 @@
         "K",
         "DEF"
       ],
-      "accepted": 5
+      "accepted": 4
     },
     {
       "league_id": "1392977483317379072",
@@ -460,7 +460,7 @@
         "K",
         "DEF"
       ],
-      "accepted": 5
+      "accepted": 3
     },
     {
       "league_id": "1393351811208871936",
@@ -494,7 +494,7 @@
         "K",
         "DEF"
       ],
-      "accepted": 4
+      "accepted": 3
     },
     {
       "league_id": "1394719780912508928",
@@ -511,7 +511,7 @@
         "FLEX",
         "FLEX"
       ],
-      "accepted": 2
+      "accepted": 1
     },
     {
       "league_id": "1394736960454545408",
@@ -528,7 +528,7 @@
         "K",
         "DEF"
       ],
-      "accepted": 5
+      "accepted": 3
     },
     {
       "league_id": "1394832678041161728",
@@ -595,7 +595,7 @@
         "K",
         "DEF"
       ],
-      "accepted": 5
+      "accepted": 4
     },
     {
       "league_id": "1395827459726770176",
@@ -613,7 +613,7 @@
         "K",
         "DEF"
       ],
-      "accepted": 4
+      "accepted": 3
     },
     {
       "league_id": "1395925276042485760",
@@ -647,7 +647,7 @@
         "K",
         "DEF"
       ],
-      "accepted": 5
+      "accepted": 3
     },
     {
       "league_id": "1396912922709458944",
@@ -664,7 +664,7 @@
         "K",
         "DEF"
       ],
-      "accepted": 4
+      "accepted": 5
     },
     {
       "league_id": "1398697840254943232",
@@ -681,7 +681,7 @@
         "K",
         "DEF"
       ],
-      "accepted": 3
+      "accepted": 4
     },
     {
       "league_id": "1399132794830987264",
@@ -699,7 +699,7 @@
         "K",
         "DEF"
       ],
-      "accepted": 4
+      "accepted": 3
     },
     {
       "league_id": "1399197943726125056",
@@ -717,7 +717,7 @@
         "K",
         "DEF"
       ],
-      "accepted": 3
+      "accepted": 2
     },
     {
       "league_id": "1399488623161704448",
@@ -750,7 +750,7 @@
         "K",
         "DEF"
       ],
-      "accepted": 4
+      "accepted": 3
     },
     {
       "league_id": "1399730088240500736",
@@ -767,7 +767,7 @@
         "K",
         "DEF"
       ],
-      "accepted": 5
+      "accepted": 4
     },
     {
       "league_id": "1400133300810420224",
@@ -801,7 +801,7 @@
         "K",
         "DEF"
       ],
-      "accepted": 4
+      "accepted": 3
     },
     {
       "league_id": "1400701943906590720",
@@ -817,7 +817,7 @@
         "K",
         "DEF"
       ],
-      "accepted": 3
+      "accepted": 2
     },
     {
       "league_id": "1401066384359710720",
@@ -834,7 +834,7 @@
         "K",
         "DEF"
       ],
-      "accepted": 2
+      "accepted": 1
     },
     {
       "league_id": "1401255623105982464",
@@ -869,7 +869,7 @@
         "K",
         "DEF"
       ],
-      "accepted": 5
+      "accepted": 4
     },
     {
       "league_id": "1401826625338761216",
@@ -965,7 +965,7 @@
         "K",
         "DEF"
       ],
-      "accepted": 2
+      "accepted": 1
     },
     {
       "league_id": "1403211792087322624",
@@ -999,7 +999,7 @@
         "K",
         "DEF"
       ],
-      "accepted": 2
+      "accepted": 3
     },
     {
       "league_id": "1403255829922062336",
@@ -1016,7 +1016,7 @@
         "K",
         "DEF"
       ],
-      "accepted": 1
+      "accepted": 0
     },
     {
       "league_id": "1403370102899937280",
@@ -1033,7 +1033,7 @@
         "K",
         "DEF"
       ],
-      "accepted": 4
+      "accepted": 3
     },
     {
       "league_id": "1403449701885300736",
@@ -1067,7 +1067,7 @@
         "K",
         "DEF"
       ],
-      "accepted": 2
+      "accepted": 1
     },
     {
       "league_id": "1406112884336963584",
@@ -1088,8 +1088,9 @@
   ],
   "rejections": {
     "wrong_season_size_or_status": 38,
+    "incomplete_adjusted_or_unmapped": 101,
     "nonstandard_format": 14,
-    "incomplete_adjusted_or_unmapped": 67
+    "tie": 1
   },
   "errors": [
     "https://api.sleeper.app/v1/league/1314524061405048832: 404",
@@ -1097,8 +1098,8 @@
   ],
   "state": {
     "season": "2026",
-    "week": 11,
+    "week": 12,
     "season_type": "regular",
-    "lastCompletedWeek": 10
+    "lastCompletedWeek": 11
   }
 }

@@ -97,16 +97,16 @@ The diversity suite tests 600 seeded packs across both seasons, plus sparse-pool
 
 ## Data Pipeline
 
-The checked-in snapshot contains **2,870 matchups**: 2,007 from 2026 Weeks 1-7 and 863 from the 2025 archive. The November 1 expansion adds 100 completed matchups from three additional ten-team leagues, including eight decided by five points or less. It is available immediately in new Practice and Endless games and joins Daily selection on November 2, 2026. Week 8 is excluded while still in progress. These are snapshot counts, not a promise of live or automatically refreshed coverage.
+The checked-in snapshot contains **3,829 matchups**: 2,966 from 2026 Weeks 1-11 and 863 from the 2025 archive. The Week 11 refresh adds 218 completed matchups, including 25 decided by five points or less. New rounds are available in Practice and Endless once deployed and are eligible for Daily selection starting December 1, 2026 (Toronto time). These are snapshot counts, not live coverage.
 
 ```sh
 npm run refresh:pool -- --known-only
-npm run refresh:clues
+npm run refresh:clues -- --from-week=11
 npm run curate:swings
 npm run check
 ```
 
-Refreshes only import completed weeks and preserve existing matchup records. New-pool snapshots protect earlier Daily selections. The data-refresh scripts access external Sleeper endpoints; some enrichment and image endpoints are undocumented and can change.
+Refreshes only import completed weeks and preserve existing matchup records. Set `--from-week` to the first newly imported current-season week to extend existing clues without changing them; omit it for a full rebuild. New-pool snapshots protect earlier Daily selections. The data-refresh scripts access external Sleeper endpoints; some enrichment and image endpoints are undocumented and can change.
 
 See [engineering notes](docs/ENGINEERING_NOTES.md) for detailed selection rules, refresh commands, deployment steps, schema history, and browser QA procedures.
 
