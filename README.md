@@ -97,11 +97,11 @@ The diversity suite tests 600 seeded packs across both seasons, plus sparse-pool
 
 ## Data Pipeline
 
-The checked-in snapshot contains **3,829 matchups**: 2,966 from 2026 Weeks 1-11 and 863 from the 2025 archive. The Week 11 refresh adds 218 completed matchups, including 25 decided by five points or less. New rounds are available in Practice and Endless once deployed and are eligible for Daily selection starting December 1, 2026 (Toronto time). These are snapshot counts, not live coverage.
+The checked-in snapshot contains **4,085 matchups**: 3,222 from 2026 Weeks 1-12 and 863 from the 2025 archive. The Week 12 refresh adds 256 completed matchups, including 29 decided by five points or less. New rounds are available in Practice and Endless once deployed and are eligible for Daily selection starting December 5, 2026 (Toronto time). These are snapshot counts, not live coverage.
 
 ```sh
 npm run refresh:pool -- --known-only
-npm run refresh:clues -- --from-week=11
+npm run refresh:clues -- --from-week=12
 npm run curate:swings
 npm run check
 ```

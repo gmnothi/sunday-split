@@ -3,13 +3,13 @@
   "reports": [
     {
       "season": 2026,
-      "total": 2966,
-      "featured": 742,
+      "total": 3222,
+      "featured": 806,
       "classes": {
-        "blowout": 232,
-        "competitive_win": 192,
-        "comfortable_win": 202,
-        "close_winner": 116
+        "blowout": 249,
+        "competitive_win": 208,
+        "comfortable_win": 227,
+        "close_winner": 122
       },
       "topExamples": [
         {
@@ -488,6 +488,17 @@
           "completeHistory": true
         },
         {
+          "key": "1381895213097684992:12:4",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "comfortable_win",
+          "score": 96.87,
+          "priorFormDeficit": 47.59,
+          "largestPlayerDeparture": 23.77,
+          "revealDeficit": 16.72,
+          "completeHistory": true
+        },
+        {
           "key": "1394185143731625984:5:3",
           "season": 2026,
           "week": 5,
@@ -543,6 +554,17 @@
           "completeHistory": true
         },
         {
+          "key": "1406112884336963584:12:4",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "blowout",
+          "score": 92.57,
+          "priorFormDeficit": 50,
+          "largestPlayerDeparture": 32.57,
+          "revealDeficit": 0,
+          "completeHistory": true
+        },
+        {
           "key": "1395402626060779520:5:5",
           "season": 2026,
           "week": 5,
@@ -584,6 +606,17 @@
           "priorFormDeficit": 33.39,
           "largestPlayerDeparture": 19.8,
           "revealDeficit": 36.16,
+          "completeHistory": true
+        },
+        {
+          "key": "1401826625338761216:12:1",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "blowout",
+          "score": 90.5,
+          "priorFormDeficit": 34.51,
+          "largestPlayerDeparture": 31.73,
+          "revealDeficit": 22,
           "completeHistory": true
         },
         {
@@ -906,6 +939,17 @@
           "completeHistory": true
         },
         {
+          "key": "1312542744433938432:12:3",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "blowout",
+          "score": 81.93,
+          "priorFormDeficit": 33.65,
+          "largestPlayerDeparture": 32.57,
+          "revealDeficit": 13.88,
+          "completeHistory": true
+        },
+        {
           "key": "1399730088240500736:8:1",
           "season": 2026,
           "week": 8,
@@ -925,6 +969,17 @@
           "priorFormDeficit": 26.6,
           "largestPlayerDeparture": 30.43,
           "revealDeficit": 26.34,
+          "completeHistory": true
+        },
+        {
+          "key": "1399197943726125056:12:4",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "blowout",
+          "score": 81.53,
+          "priorFormDeficit": 22.77,
+          "largestPlayerDeparture": 28.97,
+          "revealDeficit": 33.4,
           "completeHistory": true
         },
         {
@@ -991,6 +1046,17 @@
           "priorFormDeficit": 29.96,
           "largestPlayerDeparture": 35.43,
           "revealDeficit": 15.32,
+          "completeHistory": true
+        },
+        {
+          "key": "1390766319405662208:12:3",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "close_winner",
+          "score": 80.54,
+          "priorFormDeficit": 28.19,
+          "largestPlayerDeparture": 23.43,
+          "revealDeficit": 29.82,
           "completeHistory": true
         },
         {
@@ -1068,6 +1134,39 @@
           "priorFormDeficit": 43.61,
           "largestPlayerDeparture": 22.09,
           "revealDeficit": 6.62,
+          "completeHistory": true
+        },
+        {
+          "key": "1367294982964125696:12:1",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "competitive_win",
+          "score": 79.08,
+          "priorFormDeficit": 30.59,
+          "largestPlayerDeparture": 31.9,
+          "revealDeficit": 16.3,
+          "completeHistory": true
+        },
+        {
+          "key": "1312542744433938432:12:1",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "competitive_win",
+          "score": 78.76,
+          "priorFormDeficit": 27.86,
+          "largestPlayerDeparture": 28.97,
+          "revealDeficit": 23,
+          "completeHistory": true
+        },
+        {
+          "key": "1367294982964125696:12:3",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "comfortable_win",
+          "score": 78.41,
+          "priorFormDeficit": 43.62,
+          "largestPlayerDeparture": 24.1,
+          "revealDeficit": 3.88,
           "completeHistory": true
         },
         {
@@ -1225,6 +1324,28 @@
           "completeHistory": true
         },
         {
+          "key": "1390766319405662208:12:5",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "blowout",
+          "score": 76.67,
+          "priorFormDeficit": 0,
+          "largestPlayerDeparture": 32.57,
+          "revealDeficit": 59.1,
+          "completeHistory": true
+        },
+        {
+          "key": "1402457976001789952:12:1",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "comfortable_win",
+          "score": 76.45,
+          "priorFormDeficit": 28.4,
+          "largestPlayerDeparture": 22.07,
+          "revealDeficit": 26.78,
+          "completeHistory": true
+        },
+        {
           "key": "1395092222411563008:2:2",
           "season": 2026,
           "week": 2,
@@ -1233,6 +1354,17 @@
           "priorFormDeficit": 30.77,
           "largestPlayerDeparture": 23.23,
           "revealDeficit": 21.86,
+          "completeHistory": true
+        },
+        {
+          "key": "1381895213097684992:12:3",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "comfortable_win",
+          "score": 76.19,
+          "priorFormDeficit": 25.12,
+          "largestPlayerDeparture": 31.73,
+          "revealDeficit": 21.78,
           "completeHistory": true
         },
         {
@@ -1277,6 +1409,17 @@
           "priorFormDeficit": 33.02,
           "largestPlayerDeparture": 25.63,
           "revealDeficit": 14.84,
+          "completeHistory": true
+        },
+        {
+          "key": "1400294460448833536:12:1",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "competitive_win",
+          "score": 74.97,
+          "priorFormDeficit": 0,
+          "largestPlayerDeparture": 32.57,
+          "revealDeficit": 57.4,
           "completeHistory": true
         },
         {
@@ -1365,6 +1508,17 @@
           "priorFormDeficit": 38.11,
           "largestPlayerDeparture": 20.2,
           "revealDeficit": 11.32,
+          "completeHistory": true
+        },
+        {
+          "key": "1400701943906590720:12:3",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "comfortable_win",
+          "score": 73.15,
+          "priorFormDeficit": 27.92,
+          "largestPlayerDeparture": 23.43,
+          "revealDeficit": 22.84,
           "completeHistory": true
         },
         {
@@ -1577,6 +1731,17 @@
           "completeHistory": true
         },
         {
+          "key": "1395402626060779520:12:1",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "blowout",
+          "score": 71.1,
+          "priorFormDeficit": 29.57,
+          "largestPlayerDeparture": 21.33,
+          "revealDeficit": 20.42,
+          "completeHistory": true
+        },
+        {
           "key": "1396187833743454208:7:4",
           "season": 2026,
           "week": 7,
@@ -1585,6 +1750,17 @@
           "priorFormDeficit": 36.71,
           "largestPlayerDeparture": 14.97,
           "revealDeficit": 16.02,
+          "completeHistory": true
+        },
+        {
+          "key": "1392977483317379072:12:4",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "blowout",
+          "score": 71.04,
+          "priorFormDeficit": 28.02,
+          "largestPlayerDeparture": 31.73,
+          "revealDeficit": 12.28,
           "completeHistory": true
         },
         {
@@ -1629,6 +1805,17 @@
           "priorFormDeficit": 39.59,
           "largestPlayerDeparture": 18.5,
           "revealDeficit": 7.8,
+          "completeHistory": true
+        },
+        {
+          "key": "1403211792087322624:12:1",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "competitive_win",
+          "score": 70.39,
+          "priorFormDeficit": 18.65,
+          "largestPlayerDeparture": 32.57,
+          "revealDeficit": 24.84,
           "completeHistory": true
         },
         {
@@ -1684,6 +1871,17 @@
           "priorFormDeficit": 32.85,
           "largestPlayerDeparture": 24.27,
           "revealDeficit": 11.04,
+          "completeHistory": true
+        },
+        {
+          "key": "1392977483317379072:12:5",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "close_winner",
+          "score": 69.45,
+          "priorFormDeficit": 32.36,
+          "largestPlayerDeparture": 18.23,
+          "revealDeficit": 17.68,
           "completeHistory": true
         },
         {
@@ -1753,6 +1951,17 @@
           "completeHistory": true
         },
         {
+          "key": "1403370102899937280:12:4",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "close_winner",
+          "score": 68.47,
+          "priorFormDeficit": 12.75,
+          "largestPlayerDeparture": 22.07,
+          "revealDeficit": 42.28,
+          "completeHistory": true
+        },
+        {
           "key": "1367294982964125696:3:5",
           "season": 2026,
           "week": 3,
@@ -1761,6 +1970,17 @@
           "priorFormDeficit": 31.24,
           "largestPlayerDeparture": 14.13,
           "revealDeficit": 21.52,
+          "completeHistory": true
+        },
+        {
+          "key": "1389360119912886272:12:4",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "competitive_win",
+          "score": 68.35,
+          "priorFormDeficit": 40.85,
+          "largestPlayerDeparture": 22.07,
+          "revealDeficit": 0,
           "completeHistory": true
         },
         {
@@ -1929,6 +2149,17 @@
           "completeHistory": true
         },
         {
+          "key": "1400701943906590720:12:5",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "competitive_win",
+          "score": 65.94,
+          "priorFormDeficit": 3.71,
+          "largestPlayerDeparture": 28.97,
+          "revealDeficit": 46.4,
+          "completeHistory": true
+        },
+        {
           "key": "1400133300810420224:5:2",
           "season": 2026,
           "week": 5,
@@ -1995,6 +2226,17 @@
           "completeHistory": true
         },
         {
+          "key": "1394185143731625984:12:2",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "competitive_win",
+          "score": 65.09,
+          "priorFormDeficit": 29.7,
+          "largestPlayerDeparture": 12.87,
+          "revealDeficit": 20.54,
+          "completeHistory": true
+        },
+        {
           "key": "1390742094192066560:4:1",
           "season": 2026,
           "week": 4,
@@ -2014,6 +2256,17 @@
           "priorFormDeficit": 25.59,
           "largestPlayerDeparture": 30.43,
           "revealDeficit": 11.04,
+          "completeHistory": true
+        },
+        {
+          "key": "1389706408844365824:12:5",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "comfortable_win",
+          "score": 64.8,
+          "priorFormDeficit": 23.92,
+          "largestPlayerDeparture": 23,
+          "revealDeficit": 20.92,
           "completeHistory": true
         },
         {
@@ -2193,6 +2446,17 @@
           "completeHistory": true
         },
         {
+          "key": "1389693574206988288:12:3",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "competitive_win",
+          "score": 62.45,
+          "priorFormDeficit": 16.84,
+          "largestPlayerDeparture": 16.87,
+          "revealDeficit": 35.32,
+          "completeHistory": true
+        },
+        {
           "key": "1402102379922354176:2:3",
           "season": 2026,
           "week": 2,
@@ -2212,6 +2476,17 @@
           "priorFormDeficit": 33.74,
           "largestPlayerDeparture": 18.7,
           "revealDeficit": 8.1,
+          "completeHistory": true
+        },
+        {
+          "key": "1395827459726770176:12:5",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "blowout",
+          "score": 62.38,
+          "priorFormDeficit": 29.87,
+          "largestPlayerDeparture": 32.57,
+          "revealDeficit": 0,
           "completeHistory": true
         },
         {
@@ -2402,6 +2677,28 @@
           "completeHistory": true
         },
         {
+          "key": "1389360012215721984:12:1",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "close_winner",
+          "score": 61.01,
+          "priorFormDeficit": 25.13,
+          "largestPlayerDeparture": 23,
+          "revealDeficit": 15.32,
+          "completeHistory": true
+        },
+        {
+          "key": "1401712522104483840:12:1",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "competitive_win",
+          "score": 60.94,
+          "priorFormDeficit": 10.86,
+          "largestPlayerDeparture": 32.57,
+          "revealDeficit": 27.08,
+          "completeHistory": true
+        },
+        {
           "key": "1389740595995480066:4:3",
           "season": 2026,
           "week": 4,
@@ -2553,6 +2850,17 @@
           "priorFormDeficit": 24.8,
           "largestPlayerDeparture": 35.43,
           "revealDeficit": 1.52,
+          "completeHistory": true
+        },
+        {
+          "key": "1394832678041161728:12:5",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "blowout",
+          "score": 59.15,
+          "priorFormDeficit": 32.68,
+          "largestPlayerDeparture": 25.13,
+          "revealDeficit": 0,
           "completeHistory": true
         },
         {
@@ -2765,6 +3073,17 @@
           "completeHistory": true
         },
         {
+          "key": "1399488623161704448:12:3",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "comfortable_win",
+          "score": 56.64,
+          "priorFormDeficit": 20.13,
+          "largestPlayerDeparture": 23.77,
+          "revealDeficit": 17.68,
+          "completeHistory": true
+        },
+        {
           "key": "1389356934615814144:2:5",
           "season": 2026,
           "week": 2,
@@ -2772,6 +3091,17 @@
           "score": 56.58,
           "priorFormDeficit": 33.58,
           "largestPlayerDeparture": 21.21,
+          "revealDeficit": 0,
+          "completeHistory": true
+        },
+        {
+          "key": "1401281924655226880:12:3",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "comfortable_win",
+          "score": 56.58,
+          "priorFormDeficit": 32.1,
+          "largestPlayerDeparture": 23.43,
           "revealDeficit": 0,
           "completeHistory": true
         },
@@ -2941,6 +3271,17 @@
           "completeHistory": true
         },
         {
+          "key": "1392415516382994432:12:4",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "competitive_win",
+          "score": 55.58,
+          "priorFormDeficit": 24.5,
+          "largestPlayerDeparture": 28.97,
+          "revealDeficit": 4.86,
+          "completeHistory": true
+        },
+        {
           "key": "1403449701885300736:10:3",
           "season": 2026,
           "week": 10,
@@ -2985,6 +3326,17 @@
           "completeHistory": true
         },
         {
+          "key": "1394832678041161728:12:3",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "competitive_win",
+          "score": 55.01,
+          "priorFormDeficit": 27.36,
+          "largestPlayerDeparture": 28.97,
+          "revealDeficit": 0,
+          "completeHistory": true
+        },
+        {
           "key": "1312542744433938432:9:1",
           "season": 2026,
           "week": 9,
@@ -3018,6 +3370,17 @@
           "completeHistory": true
         },
         {
+          "key": "1367223707642134528:12:3",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "comfortable_win",
+          "score": 54.8,
+          "priorFormDeficit": 24.82,
+          "largestPlayerDeparture": 32.57,
+          "revealDeficit": 0,
+          "completeHistory": true
+        },
+        {
           "key": "1381895213097684992:7:2",
           "season": 2026,
           "week": 7,
@@ -3026,6 +3389,17 @@
           "priorFormDeficit": 33.77,
           "largestPlayerDeparture": 18.17,
           "revealDeficit": 0.98,
+          "completeHistory": true
+        },
+        {
+          "key": "1367223707642134528:12:5",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "competitive_win",
+          "score": 54.71,
+          "priorFormDeficit": 7.16,
+          "largestPlayerDeparture": 22.07,
+          "revealDeficit": 36.9,
           "completeHistory": true
         },
         {
@@ -3048,6 +3422,17 @@
           "priorFormDeficit": 36.46,
           "largestPlayerDeparture": 13.6,
           "revealDeficit": 0,
+          "completeHistory": true
+        },
+        {
+          "key": "1400133300810420224:12:5",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "competitive_win",
+          "score": 54.65,
+          "priorFormDeficit": 14.12,
+          "largestPlayerDeparture": 19.07,
+          "revealDeficit": 29.4,
           "completeHistory": true
         },
         {
@@ -3150,6 +3535,17 @@
           "completeHistory": false
         },
         {
+          "key": "1395925276042485760:12:1",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "comfortable_win",
+          "score": 53.74,
+          "priorFormDeficit": 24.11,
+          "largestPlayerDeparture": 32.57,
+          "revealDeficit": 0,
+          "completeHistory": true
+        },
+        {
           "key": "1389363029384114176:11:5",
           "season": 2026,
           "week": 11,
@@ -3191,6 +3587,17 @@
           "priorFormDeficit": 35.52,
           "largestPlayerDeparture": 13.33,
           "revealDeficit": 0,
+          "completeHistory": true
+        },
+        {
+          "key": "1389360119912886272:12:1",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "comfortable_win",
+          "score": 53.25,
+          "priorFormDeficit": 0,
+          "largestPlayerDeparture": 32.57,
+          "revealDeficit": 35.68,
           "completeHistory": true
         },
         {
@@ -3546,6 +3953,17 @@
           "completeHistory": false
         },
         {
+          "key": "1395181284304617472:12:5",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "blowout",
+          "score": 51.18,
+          "priorFormDeficit": 28.5,
+          "largestPlayerDeparture": 23.43,
+          "revealDeficit": 0,
+          "completeHistory": true
+        },
+        {
           "key": "1395402626060779520:5:1",
           "season": 2026,
           "week": 5,
@@ -3623,6 +4041,17 @@
           "completeHistory": true
         },
         {
+          "key": "1389693574206988288:12:5",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "close_winner",
+          "score": 50.65,
+          "priorFormDeficit": 0,
+          "largestPlayerDeparture": 22.07,
+          "revealDeficit": 43.58,
+          "completeHistory": true
+        },
+        {
           "key": "1396912922709458944:6:4",
           "season": 2026,
           "week": 6,
@@ -3678,6 +4107,17 @@
           "completeHistory": true
         },
         {
+          "key": "1399582281898672128:12:5",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "competitive_win",
+          "score": 50.25,
+          "priorFormDeficit": 22.97,
+          "largestPlayerDeparture": 22.07,
+          "revealDeficit": 8.72,
+          "completeHistory": true
+        },
+        {
           "key": "1367294982964125696:7:3",
           "season": 2026,
           "week": 7,
@@ -3719,6 +4159,17 @@
           "priorFormDeficit": 31.47,
           "largestPlayerDeparture": 17.7,
           "revealDeficit": 0,
+          "completeHistory": true
+        },
+        {
+          "key": "1396187833743454208:12:3",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "blowout",
+          "score": 49.84,
+          "priorFormDeficit": 16.42,
+          "largestPlayerDeparture": 33.05,
+          "revealDeficit": 7.16,
           "completeHistory": true
         },
         {
@@ -3832,6 +4283,17 @@
           "completeHistory": true
         },
         {
+          "key": "1402102379922354176:12:4",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "blowout",
+          "score": 49.27,
+          "priorFormDeficit": 30.69,
+          "largestPlayerDeparture": 18.23,
+          "revealDeficit": 0,
+          "completeHistory": true
+        },
+        {
           "key": "1402832254970953728:8:4",
           "season": 2026,
           "week": 8,
@@ -3895,6 +4357,17 @@
           "priorFormDeficit": 16.78,
           "largestPlayerDeparture": 28.07,
           "revealDeficit": 10.82,
+          "completeHistory": true
+        },
+        {
+          "key": "1389363029384114176:12:1",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "competitive_win",
+          "score": 49.04,
+          "priorFormDeficit": 24.46,
+          "largestPlayerDeparture": 23.43,
+          "revealDeficit": 3.92,
           "completeHistory": true
         },
         {
@@ -3986,6 +4459,17 @@
           "completeHistory": true
         },
         {
+          "key": "1312635303336357888:12:4",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "comfortable_win",
+          "score": 48.33,
+          "priorFormDeficit": 0,
+          "largestPlayerDeparture": 32.57,
+          "revealDeficit": 30.76,
+          "completeHistory": true
+        },
+        {
           "key": "1392977483317379072:5:5",
           "season": 2026,
           "week": 5,
@@ -3994,6 +4478,17 @@
           "priorFormDeficit": 0,
           "largestPlayerDeparture": 22.53,
           "revealDeficit": 40.78,
+          "completeHistory": true
+        },
+        {
+          "key": "1401826625338761216:12:4",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "competitive_win",
+          "score": 48.26,
+          "priorFormDeficit": 7.02,
+          "largestPlayerDeparture": 18.23,
+          "revealDeficit": 34.5,
           "completeHistory": true
         },
         {
@@ -4104,6 +4599,17 @@
           "priorFormDeficit": 5.98,
           "largestPlayerDeparture": 21.5,
           "revealDeficit": 32.16,
+          "completeHistory": true
+        },
+        {
+          "key": "1399730088240500736:12:2",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "comfortable_win",
+          "score": 47.53,
+          "priorFormDeficit": 0,
+          "largestPlayerDeparture": 31.73,
+          "revealDeficit": 30.8,
           "completeHistory": true
         },
         {
@@ -4481,6 +4987,17 @@
           "completeHistory": false
         },
         {
+          "key": "1389360119912886272:12:3",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "comfortable_win",
+          "score": 46.07,
+          "priorFormDeficit": 17.39,
+          "largestPlayerDeparture": 13.17,
+          "revealDeficit": 19.98,
+          "completeHistory": true
+        },
+        {
           "key": "1393351811208871936:7:1",
           "season": 2026,
           "week": 7,
@@ -4533,6 +5050,17 @@
           "priorFormDeficit": 8.49,
           "largestPlayerDeparture": 29.37,
           "revealDeficit": 18.6,
+          "completeHistory": true
+        },
+        {
+          "key": "1389740595995480066:12:1",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "close_winner",
+          "score": 45.68,
+          "priorFormDeficit": 15.51,
+          "largestPlayerDeparture": 19.57,
+          "revealDeficit": 17.84,
           "completeHistory": true
         },
         {
@@ -4635,6 +5163,17 @@
           "completeHistory": true
         },
         {
+          "key": "1394832678041161728:12:4",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "blowout",
+          "score": 45.03,
+          "priorFormDeficit": 25.31,
+          "largestPlayerDeparture": 22.07,
+          "revealDeficit": 0,
+          "completeHistory": true
+        },
+        {
           "key": "1389360119912886272:5:1",
           "season": 2026,
           "week": 5,
@@ -4654,6 +5193,17 @@
           "priorFormDeficit": 20.8,
           "largestPlayerDeparture": 17.7,
           "revealDeficit": 11.06,
+          "completeHistory": true
+        },
+        {
+          "key": "1399197943726125056:12:2",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "blowout",
+          "score": 44.95,
+          "priorFormDeficit": 25.25,
+          "largestPlayerDeparture": 22.07,
+          "revealDeficit": 0,
           "completeHistory": true
         },
         {
@@ -4822,6 +5372,17 @@
           "completeHistory": true
         },
         {
+          "key": "1389363029384114176:12:5",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "competitive_win",
+          "score": 44.31,
+          "priorFormDeficit": 0,
+          "largestPlayerDeparture": 28.97,
+          "revealDeficit": 30.34,
+          "completeHistory": true
+        },
+        {
           "key": "1393351811208871936:8:3",
           "season": 2026,
           "week": 8,
@@ -4907,6 +5468,17 @@
           "priorFormDeficit": 0,
           "largestPlayerDeparture": 25.63,
           "revealDeficit": 33.4,
+          "completeHistory": true
+        },
+        {
+          "key": "1399730088240500736:12:5",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "comfortable_win",
+          "score": 44.02,
+          "priorFormDeficit": 15.11,
+          "largestPlayerDeparture": 16.7,
+          "revealDeficit": 19.66,
           "completeHistory": true
         },
         {
@@ -5064,6 +5636,17 @@
           "completeHistory": true
         },
         {
+          "key": "1396912922709458944:12:5",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "comfortable_win",
+          "score": 43.56,
+          "priorFormDeficit": 0,
+          "largestPlayerDeparture": 23,
+          "revealDeficit": 35.56,
+          "completeHistory": true
+        },
+        {
           "key": "1401255623105982464:5:1",
           "season": 2026,
           "week": 5,
@@ -5072,6 +5655,17 @@
           "priorFormDeficit": 23.94,
           "largestPlayerDeparture": 22.53,
           "revealDeficit": 0,
+          "completeHistory": true
+        },
+        {
+          "key": "1402727529042718720:12:2",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "blowout",
+          "score": 43.43,
+          "priorFormDeficit": 11.76,
+          "largestPlayerDeparture": 19.73,
+          "revealDeficit": 21.06,
           "completeHistory": true
         },
         {
@@ -5482,6 +6076,17 @@
           "completeHistory": true
         },
         {
+          "key": "1401826625338761216:12:2",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "competitive_win",
+          "score": 41.88,
+          "priorFormDeficit": 12.75,
+          "largestPlayerDeparture": 26.47,
+          "revealDeficit": 11.28,
+          "completeHistory": true
+        },
+        {
           "key": "1403072250596306944:11:3",
           "season": 2026,
           "week": 11,
@@ -5592,6 +6197,17 @@
           "completeHistory": true
         },
         {
+          "key": "1395092222411563008:12:1",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "competitive_win",
+          "score": 41.19,
+          "priorFormDeficit": 0,
+          "largestPlayerDeparture": 28.97,
+          "revealDeficit": 27.22,
+          "completeHistory": true
+        },
+        {
           "key": "1389755923915894784:9:2",
           "season": 2026,
           "week": 9,
@@ -5614,6 +6230,17 @@
           "completeHistory": true
         },
         {
+          "key": "1389357974920654848:12:5",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "close_winner",
+          "score": 41.06,
+          "priorFormDeficit": 4.5,
+          "largestPlayerDeparture": 23.77,
+          "revealDeficit": 25.54,
+          "completeHistory": true
+        },
+        {
           "key": "1367223707642134528:3:2",
           "season": 2026,
           "week": 3,
@@ -5633,6 +6260,17 @@
           "priorFormDeficit": 21.15,
           "largestPlayerDeparture": 16.57,
           "revealDeficit": 7.72,
+          "completeHistory": true
+        },
+        {
+          "key": "1401281924655226880:12:5",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "blowout",
+          "score": 40.99,
+          "priorFormDeficit": 0,
+          "largestPlayerDeparture": 32.57,
+          "revealDeficit": 23.42,
           "completeHistory": true
         },
         {
@@ -5677,6 +6315,17 @@
           "priorFormDeficit": 8.29,
           "largestPlayerDeparture": 26.81,
           "revealDeficit": 16.58,
+          "completeHistory": true
+        },
+        {
+          "key": "1389362699644706816:12:4",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "blowout",
+          "score": 40.83,
+          "priorFormDeficit": 10.56,
+          "largestPlayerDeparture": 28.97,
+          "revealDeficit": 11.02,
           "completeHistory": true
         },
         {
@@ -5768,6 +6417,28 @@
           "completeHistory": true
         },
         {
+          "key": "1401826625338761216:12:3",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "close_winner",
+          "score": 40.33,
+          "priorFormDeficit": 0,
+          "largestPlayerDeparture": 23.77,
+          "revealDeficit": 31.56,
+          "completeHistory": true
+        },
+        {
+          "key": "1389708072447901696:12:2",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "comfortable_win",
+          "score": 40.31,
+          "priorFormDeficit": 0,
+          "largestPlayerDeparture": 19.73,
+          "revealDeficit": 35.58,
+          "completeHistory": true
+        },
+        {
           "key": "1394185143731625984:10:1",
           "season": 2026,
           "week": 10,
@@ -5853,6 +6524,17 @@
           "priorFormDeficit": 19.5,
           "largestPlayerDeparture": 16.33,
           "revealDeficit": 9.22,
+          "completeHistory": true
+        },
+        {
+          "key": "1384928008862732288:12:3",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "comfortable_win",
+          "score": 39.79,
+          "priorFormDeficit": 0,
+          "largestPlayerDeparture": 23.77,
+          "revealDeficit": 31.02,
           "completeHistory": true
         },
         {
@@ -6197,6 +6879,17 @@
           "completeHistory": true
         },
         {
+          "key": "1389357974920654848:12:4",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "comfortable_win",
+          "score": 38.2,
+          "priorFormDeficit": 1.82,
+          "largestPlayerDeparture": 26.47,
+          "revealDeficit": 24,
+          "completeHistory": true
+        },
+        {
           "key": "1389708072447901696:6:2",
           "season": 2026,
           "week": 6,
@@ -6282,6 +6975,17 @@
           "priorFormDeficit": 17.36,
           "largestPlayerDeparture": 26.81,
           "revealDeficit": 0,
+          "completeHistory": true
+        },
+        {
+          "key": "1402049937130164224:12:3",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "blowout",
+          "score": 37.75,
+          "priorFormDeficit": 0,
+          "largestPlayerDeparture": 31.73,
+          "revealDeficit": 21.02,
           "completeHistory": true
         },
         {
@@ -6483,6 +7187,17 @@
           "completeHistory": true
         },
         {
+          "key": "1389356934615814144:12:5",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "comfortable_win",
+          "score": 37.13,
+          "priorFormDeficit": 0,
+          "largestPlayerDeparture": 23.43,
+          "revealDeficit": 28.7,
+          "completeHistory": true
+        },
+        {
           "key": "1390766319405662208:3:1",
           "season": 2026,
           "week": 3,
@@ -6670,6 +7385,17 @@
           "completeHistory": true
         },
         {
+          "key": "1312542744433938432:12:2",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "comfortable_win",
+          "score": 36.6,
+          "priorFormDeficit": 2.06,
+          "largestPlayerDeparture": 25.13,
+          "revealDeficit": 23.38,
+          "completeHistory": true
+        },
+        {
           "key": "1389706408844365824:2:1",
           "season": 2026,
           "week": 2,
@@ -6733,6 +7459,17 @@
           "priorFormDeficit": 0,
           "largestPlayerDeparture": 16,
           "revealDeficit": 35.38,
+          "completeHistory": true
+        },
+        {
+          "key": "1389363029384114176:12:3",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "comfortable_win",
+          "score": 36.34,
+          "priorFormDeficit": 4.46,
+          "largestPlayerDeparture": 32.57,
+          "revealDeficit": 12.08,
           "completeHistory": true
         },
         {
@@ -6890,6 +7627,17 @@
           "completeHistory": true
         },
         {
+          "key": "1402102379922354176:12:3",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "blowout",
+          "score": 35.73,
+          "priorFormDeficit": 0,
+          "largestPlayerDeparture": 31.73,
+          "revealDeficit": 19,
+          "completeHistory": true
+        },
+        {
           "key": "1389704453954736128:6:1",
           "season": 2026,
           "week": 6,
@@ -6953,6 +7701,17 @@
           "priorFormDeficit": 2.25,
           "largestPlayerDeparture": 35.43,
           "revealDeficit": 11.8,
+          "completeHistory": true
+        },
+        {
+          "key": "1395827459726770176:12:1",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "close_winner",
+          "score": 35.61,
+          "priorFormDeficit": 0,
+          "largestPlayerDeparture": 23.43,
+          "revealDeficit": 27.18,
           "completeHistory": true
         },
         {
@@ -7077,6 +7836,17 @@
           "completeHistory": true
         },
         {
+          "key": "1395092222411563008:12:2",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "competitive_win",
+          "score": 34.88,
+          "priorFormDeficit": 20.1,
+          "largestPlayerDeparture": 19.73,
+          "revealDeficit": 0,
+          "completeHistory": true
+        },
+        {
           "key": "1395402626060779520:7:5",
           "season": 2026,
           "week": 7,
@@ -7140,6 +7910,17 @@
           "priorFormDeficit": 16.09,
           "largestPlayerDeparture": 25.63,
           "revealDeficit": 0,
+          "completeHistory": true
+        },
+        {
+          "key": "1396187833743454208:12:1",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "blowout",
+          "score": 34.75,
+          "priorFormDeficit": 3.94,
+          "largestPlayerDeparture": 21.4,
+          "revealDeficit": 22.44,
           "completeHistory": true
         },
         {
@@ -7275,6 +8056,17 @@
           "completeHistory": true
         },
         {
+          "key": "1389740595995480066:12:4",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "blowout",
+          "score": 34.2,
+          "priorFormDeficit": 11.2,
+          "largestPlayerDeparture": 32.4,
+          "revealDeficit": 0,
+          "completeHistory": true
+        },
+        {
           "key": "1390742094192066560:10:2",
           "season": 2026,
           "week": 10,
@@ -7294,6 +8086,17 @@
           "priorFormDeficit": 19.06,
           "largestPlayerDeparture": 20.56,
           "revealDeficit": 0,
+          "completeHistory": true
+        },
+        {
+          "key": "1394185143731625984:12:1",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "comfortable_win",
+          "score": 34.11,
+          "priorFormDeficit": 0,
+          "largestPlayerDeparture": 32.57,
+          "revealDeficit": 16.54,
           "completeHistory": true
         },
         {
@@ -7338,6 +8141,17 @@
           "priorFormDeficit": 3.85,
           "largestPlayerDeparture": 31.93,
           "revealDeficit": 11.28,
+          "completeHistory": true
+        },
+        {
+          "key": "1392977483317379072:12:2",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "comfortable_win",
+          "score": 33.98,
+          "priorFormDeficit": 20.35,
+          "largestPlayerDeparture": 18.46,
+          "revealDeficit": 0,
           "completeHistory": true
         },
         {
@@ -7415,6 +8229,17 @@
           "priorFormDeficit": 17.05,
           "largestPlayerDeparture": 17.63,
           "revealDeficit": 5.52,
+          "completeHistory": true
+        },
+        {
+          "key": "1403072250596306944:12:4",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "comfortable_win",
+          "score": 33.73,
+          "priorFormDeficit": 0,
+          "largestPlayerDeparture": 31.57,
+          "revealDeficit": 17.16,
           "completeHistory": true
         },
         {
@@ -7561,6 +8386,17 @@
           "completeHistory": true
         },
         {
+          "key": "1403211792087322624:12:3",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "blowout",
+          "score": 33.29,
+          "priorFormDeficit": 0,
+          "largestPlayerDeparture": 19.73,
+          "revealDeficit": 28.56,
+          "completeHistory": true
+        },
+        {
           "key": "1395181284304617472:3:4",
           "season": 2026,
           "week": 3,
@@ -7623,6 +8459,17 @@
           "score": 33.03,
           "priorFormDeficit": 0,
           "largestPlayerDeparture": 22.09,
+          "revealDeficit": 25.94,
+          "completeHistory": true
+        },
+        {
+          "key": "1406112884336963584:12:3",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "blowout",
+          "score": 33.01,
+          "priorFormDeficit": 0,
+          "largestPlayerDeparture": 22.07,
           "revealDeficit": 25.94,
           "completeHistory": true
         },
@@ -7704,6 +8551,17 @@
           "completeHistory": true
         },
         {
+          "key": "1406112884336963584:12:5",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "comfortable_win",
+          "score": 32.63,
+          "priorFormDeficit": 16.13,
+          "largestPlayerDeparture": 23.43,
+          "revealDeficit": 0,
+          "completeHistory": true
+        },
+        {
           "key": "1403211792087322624:9:1",
           "season": 2026,
           "week": 9,
@@ -7712,6 +8570,17 @@
           "priorFormDeficit": 0,
           "largestPlayerDeparture": 20.2,
           "revealDeficit": 27.38,
+          "completeHistory": true
+        },
+        {
+          "key": "1393351811208871936:12:1",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "comfortable_win",
+          "score": 32.53,
+          "priorFormDeficit": 0,
+          "largestPlayerDeparture": 28.97,
+          "revealDeficit": 18.56,
           "completeHistory": true
         },
         {
@@ -7770,6 +8639,17 @@
           "completeHistory": true
         },
         {
+          "key": "1395402626060779520:12:4",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "comfortable_win",
+          "score": 32.43,
+          "priorFormDeficit": 4.32,
+          "largestPlayerDeparture": 18.79,
+          "revealDeficit": 22.16,
+          "completeHistory": true
+        },
+        {
           "key": "1402049937130164224:5:3",
           "season": 2026,
           "week": 5,
@@ -7812,6 +8692,17 @@
           "largestPlayerDeparture": 24.27,
           "revealDeficit": 22.96,
           "completeHistory": false
+        },
+        {
+          "key": "1392415516382994432:12:3",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "competitive_win",
+          "score": 32.21,
+          "priorFormDeficit": 0,
+          "largestPlayerDeparture": 32.57,
+          "revealDeficit": 14.64,
+          "completeHistory": true
         },
         {
           "key": "1395925276042485760:5:5",
@@ -7866,6 +8757,17 @@
           "priorFormDeficit": 15.64,
           "largestPlayerDeparture": 17.9,
           "revealDeficit": 5.74,
+          "completeHistory": true
+        },
+        {
+          "key": "1399132794830987264:12:2",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "close_winner",
+          "score": 32.05,
+          "priorFormDeficit": 2.91,
+          "largestPlayerDeparture": 32.57,
+          "revealDeficit": 10.12,
           "completeHistory": true
         },
         {
@@ -8166,6 +9068,17 @@
           "completeHistory": true
         },
         {
+          "key": "1395925276042485760:12:2",
+          "season": 2026,
+          "week": 12,
+          "resultClass": "blowout",
+          "score": 30.98,
+          "priorFormDeficit": 17.77,
+          "largestPlayerDeparture": 19.33,
+          "revealDeficit": 0,
+          "completeHistory": true
+        },
+        {
           "key": "1403255829922062336:8:2",
           "season": 2026,
           "week": 8,
@@ -8184,215 +9097,6 @@
           "score": 30.93,
           "priorFormDeficit": 18,
           "largestPlayerDeparture": 18.93,
-          "revealDeficit": 0,
-          "completeHistory": true
-        },
-        {
-          "key": "1400701943906590720:3:1",
-          "season": 2026,
-          "week": 3,
-          "resultClass": "competitive_win",
-          "score": 30.9,
-          "priorFormDeficit": 0,
-          "largestPlayerDeparture": 17.9,
-          "revealDeficit": 28,
-          "completeHistory": true
-        },
-        {
-          "key": "1399197943726125056:1:1",
-          "season": 2026,
-          "week": 1,
-          "resultClass": "blowout",
-          "score": 30.89,
-          "priorFormDeficit": 0,
-          "largestPlayerDeparture": 25.63,
-          "revealDeficit": 20.26,
-          "completeHistory": true
-        },
-        {
-          "key": "1389356934615814144:1:5",
-          "season": 2026,
-          "week": 1,
-          "resultClass": "comfortable_win",
-          "score": 30.85,
-          "priorFormDeficit": 0,
-          "largestPlayerDeparture": 25.63,
-          "revealDeficit": 20.22,
-          "completeHistory": true
-        },
-        {
-          "key": "1395092222411563008:6:4",
-          "season": 2026,
-          "week": 6,
-          "resultClass": "comfortable_win",
-          "score": 30.85,
-          "priorFormDeficit": 19.42,
-          "largestPlayerDeparture": 13.6,
-          "revealDeficit": 1.72,
-          "completeHistory": true
-        },
-        {
-          "key": "1403213200903712768:7:2",
-          "season": 2026,
-          "week": 7,
-          "resultClass": "close_winner",
-          "score": 30.83,
-          "priorFormDeficit": 17.75,
-          "largestPlayerDeparture": 11.1,
-          "revealDeficit": 4.2,
-          "completeHistory": true
-        },
-        {
-          "key": "1395402626060779520:7:4",
-          "season": 2026,
-          "week": 7,
-          "resultClass": "competitive_win",
-          "score": 30.66,
-          "priorFormDeficit": 0,
-          "largestPlayerDeparture": 14.8,
-          "revealDeficit": 30.66,
-          "completeHistory": true
-        },
-        {
-          "key": "1399488623161704448:1:3",
-          "season": 2026,
-          "week": 1,
-          "resultClass": "blowout",
-          "score": 30.64,
-          "priorFormDeficit": 17.54,
-          "largestPlayerDeparture": 19.33,
-          "revealDeficit": 0,
-          "completeHistory": true
-        },
-        {
-          "key": "1402727529042718720:10:5",
-          "season": 2026,
-          "week": 10,
-          "resultClass": "blowout",
-          "score": 30.61,
-          "priorFormDeficit": 0,
-          "largestPlayerDeparture": 21.17,
-          "revealDeficit": 24.44,
-          "completeHistory": true
-        },
-        {
-          "key": "1389708072447901696:4:4",
-          "season": 2026,
-          "week": 4,
-          "resultClass": "blowout",
-          "score": 30.59,
-          "priorFormDeficit": 0,
-          "largestPlayerDeparture": 35.43,
-          "revealDeficit": 10.16,
-          "completeHistory": true
-        },
-        {
-          "key": "1403255829922062336:4:1",
-          "season": 2026,
-          "week": 4,
-          "resultClass": "competitive_win",
-          "score": 30.59,
-          "priorFormDeficit": 0,
-          "largestPlayerDeparture": 22.09,
-          "revealDeficit": 23.5,
-          "completeHistory": true
-        },
-        {
-          "key": "1403255829922062336:6:4",
-          "season": 2026,
-          "week": 6,
-          "resultClass": "competitive_win",
-          "score": 30.41,
-          "priorFormDeficit": 17.61,
-          "largestPlayerDeparture": 12.73,
-          "revealDeficit": 4,
-          "completeHistory": true
-        },
-        {
-          "key": "1406112884336963584:2:3",
-          "season": 2026,
-          "week": 2,
-          "resultClass": "comfortable_win",
-          "score": 30.38,
-          "priorFormDeficit": 0,
-          "largestPlayerDeparture": 23.86,
-          "revealDeficit": 21.52,
-          "completeHistory": true
-        },
-        {
-          "key": "1406112884336963584:5:2",
-          "season": 2026,
-          "week": 5,
-          "resultClass": "blowout",
-          "score": 30.33,
-          "priorFormDeficit": 0,
-          "largestPlayerDeparture": 32.81,
-          "revealDeficit": 12.52,
-          "completeHistory": true
-        },
-        {
-          "key": "1389693574206988288:5:2",
-          "season": 2026,
-          "week": 5,
-          "resultClass": "close_winner",
-          "score": 30.25,
-          "priorFormDeficit": 15.83,
-          "largestPlayerDeparture": 21.5,
-          "revealDeficit": 0,
-          "completeHistory": true
-        },
-        {
-          "key": "1389755923915894784:4:5",
-          "season": 2026,
-          "week": 4,
-          "resultClass": "competitive_win",
-          "score": 30.25,
-          "priorFormDeficit": 0,
-          "largestPlayerDeparture": 19.03,
-          "revealDeficit": 26.22,
-          "completeHistory": true
-        },
-        {
-          "key": "1367223707642134528:10:3",
-          "season": 2026,
-          "week": 10,
-          "resultClass": "blowout",
-          "score": 30.17,
-          "priorFormDeficit": 0,
-          "largestPlayerDeparture": 31.57,
-          "revealDeficit": 13.6,
-          "completeHistory": true
-        },
-        {
-          "key": "1400133300810420224:3:2",
-          "season": 2026,
-          "week": 3,
-          "resultClass": "close_winner",
-          "score": 30.16,
-          "priorFormDeficit": 6.19,
-          "largestPlayerDeparture": 15.33,
-          "revealDeficit": 20.54,
-          "completeHistory": true
-        },
-        {
-          "key": "1392415516382994432:5:4",
-          "season": 2026,
-          "week": 5,
-          "resultClass": "close_winner",
-          "score": 30.13,
-          "priorFormDeficit": 1.52,
-          "largestPlayerDeparture": 29.37,
-          "revealDeficit": 13.48,
-          "completeHistory": true
-        },
-        {
-          "key": "1389363029384114176:6:2",
-          "season": 2026,
-          "week": 6,
-          "resultClass": "blowout",
-          "score": 30.12,
-          "priorFormDeficit": 17.43,
-          "largestPlayerDeparture": 18.97,
           "revealDeficit": 0,
           "completeHistory": true
         }
